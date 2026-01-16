@@ -1,0 +1,103 @@
+Write a Java program to generate all possible Gmail email IDs. Write the output on a .txt file and show the output in the console also, and write the last total email ID count generated. 
+
+✔ Keeps total email length = 20 and 21 characters (before @gmail.com)
+✔ Take words_ending_with_l.txt as an input file and replace "*" with English words commonly used for creating email IDs of length 2, 3, 4, 7, 8, 9, 10, 13, 14, and 15 accordingly, and they must end with the character "l" and alphanumerics before and after the English word + the rest of the digit.
+
+	s******************l@gmail.com
+	sakshi*************l@gmail.com
+	sakshi.************l@gmail.com
+	sakshivirha********l@gmail.com
+	sakshi.virha*******l@gmail.com
+	sakshi.virha.******l@gmail.com
+	sakshivirha.cloud**l@gmail.com
+	sakshivirha.cloud.*l@gmail.com
+	sakshivirha.devops*l@gmail.com
+	sakshi**************l@gmail.com
+	sakshi.*************l@gmail.com
+	sakshivirha*********l@gmail.com
+	sakshi.virha********l@gmail.com
+	sakshi.virha.*******l@gmail.com
+	sakshivirha.cloud***l@gmail.com
+	sakshivirha.cloud.**l@gmail.com
+	sakshivirha.devops**l@gmail.com
+	
+
+✔ Do not allow single, double, triple, etc., multiples of the same English character in sequence.
+✔ Replace "*" with digits of length 1, 2, 3, 8, 9, 10 accordingly, and they must end with the digit "8" and "9"
+
+	sakshi**************8@gmail.com
+	sakshi.*************8@gmail.com
+	sakshivirha*********8@gmail.com
+	sakshivirha.********8@gmail.com
+	sakshi.virha********8@gmail.com
+	sakshi.virha.*******8@gmail.com
+	sakshivirha.cloud.**8@gmail.com
+	sakshivirha.cloud***8@gmail.com
+	sakshivirha.devops**8@gmail.com
+	sakshivirha.devops.*8@gmail.com
+
+✔ Allow multiples of the same digit in sequence.
+✔ Generates human-like Gmail IDs, exactly like your examples.
+✔ Avoids invalid Gmail formats (no consecutive dots, no start/end dot)
+✔ input/output file location E:\Project-Anurag\all_core_java_program\src\main\java\com\all\core\java\gmail\Id\generator
+✔ Use multithreading for fast working.
+✔ Separate programs for English words and digits 
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+	sakshi*************l@gmail.com
+	sakshi**************l@gmail.com
+	sakshi.*************l@gmail.com
+	sakshi.**************l@gmail.com
+	sakshivirha********l@gmail.com
+	sakshivirha*********l@gmail.com
+	sakshi.virha*******l@gmail.com
+	sakshi.virha********l@gmail.com
+	sakshi.virha.******l@gmail.com
+	sakshi.virha.*******l@gmail.com
+
+	sakshi**************8@gmail.com
+    sakshi.*************8@gmail.com
+    sakshi.virha********8@gmail.com
+    sakshi.virha.*******8@gmail.com
+    sakshi.virha.cloud**8@gmail.com
+    sakshi.virha.cloud.*8@gmail.com
+    sakshi.virha.devops*8@gmail.com
+    sakshi.virha.devops.8@gmail.com
+    sakshivirha*********8@gmail.com
+    sakshivirha.********8@gmail.com
+    sakshivirha.cloud***8@gmail.com
+    sakshivirha.cloud.**8@gmail.com
+    sakshivirha.devops**8@gmail.com
+    sakshivirha.devops.*8@gmail.com
+    
+	virha***************8@gmail.com
+    virha.**************8@gmail.com
+    virha.sakshi********8@gmail.com
+    virha.sakshi.*******8@gmail.com
+    virha.sakshi.cloud**8@gmail.com
+    virha.sakshi.cloud.*8@gmail.com
+    virha.sakshi.devops*8@gmail.com
+    virha.sakshi.devops.8@gmail.com
+    virhasakshi*********8@gmail.com
+    virhasakshi.********8@gmail.com
+    virhasakshi.cloud***8@gmail.com
+    virhasakshi.cloud.**8@gmail.com
+    virhasakshi.devops**8@gmail.com
+    virhasakshi.devops.*8@gmail.com
+    
+	hello.world.********8@gmail.com
+    hello.world.cloud***8@gmail.com
+    hello.world.cloud.**8@gmail.com
+    hello.world.devops**8@gmail.com
+    hello.world.devops.*8@gmail.com
+    helloworld**********8@gmail.com
+    helloworld.*********8@gmail.com
+    helloworld.cloud****8@gmail.com
+    helloworld.cloud.***8@gmail.com
+    helloworld.devops***8@gmail.com
+    helloworld.devops.**8@gmail.com
+    helloworldcloud*****8@gmail.com
+    helloworldcloud.****8@gmail.com
+    helloworlddevops****8@gmail.com
+    helloworlddevops.***8@gmail.com
